@@ -1,0 +1,6 @@
+{
+  "name": "Touchline",
+  "description": "Local football match scorer, live scoreboard, player stats, and tournament manager for friends and community leagues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
